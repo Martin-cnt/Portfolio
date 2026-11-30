@@ -174,16 +174,16 @@ input:focus, textarea:focus { outline: 2px solid var(--accent-dark); outline-off
 .project-copy p { font-size: 1.1rem; line-height: 1.75; text-align: justify; }
 .carousel { max-width: 720px; margin: 0 auto 40px; }
 .carousel-slide { margin: 0; }
-.carousel-image-button { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.carousel-image-button { display: block; width: 100%; height: min(60vh, 405px); padding: 0; border: 0; background: transparent; cursor: pointer; }
 .carousel-image-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-.carousel img { display: block; width: 100%; height: auto; max-height: 60vh; object-fit: contain; border: 1px solid #111; }
+.carousel img { display: block; width: 100%; height: 100%; object-fit: contain; border: 1px solid #111; }
 .carousel-slide figcaption { margin-top: 12px; color: var(--muted); text-align: center; }
 .carousel-stage { position: relative; }
-.carousel-arrows { position: absolute; top: 0; right: -58px; bottom: 0; left: -58px; display: flex; align-items: center; justify-content: space-between; pointer-events: none; }
+.carousel-arrows { position: absolute; top: 0; right: -58px; left: -58px; height: min(60vh, 405px); display: flex; align-items: center; justify-content: space-between; pointer-events: none; }
 .carousel-arrows .carousel-button { pointer-events: auto; }
 .carousel-count { margin: 12px 0 0; color: var(--muted); font-size: .9rem; font-weight: 700; text-align: center; }
-.carousel-button { display: grid; width: 44px; height: 44px; place-items: center; border: 0; border-radius: 50%; background: var(--accent); color: var(--white); font-size: 1.4rem; cursor: pointer; transition: background .2s, transform .2s; }
-.carousel-button:hover, .carousel-button:focus-visible { background: var(--accent-dark); transform: scale(1.08); }
+.carousel-button { display: grid; width: 44px; height: 44px; place-items: center; border: 0; border-radius: 50%; background: var(--accent); color: var(--white); font-size: 1.4rem; cursor: pointer; transition: background .2s; }
+.carousel-button:hover, .carousel-button:focus-visible { background: var(--accent-dark); }
 .image-lightbox { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden; overscroll-behavior: contain; padding: 64px 24px 24px; background: rgba(15, 23, 34, .94); }
 .image-lightbox-close { position: absolute; top: 18px; right: 24px; display: grid; width: 44px; height: 44px; place-items: center; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: transparent; color: var(--white); font-size: 1.8rem; cursor: pointer; }
 .image-lightbox-close:hover, .image-lightbox-close:focus-visible { background: var(--white); color: var(--dark); }
@@ -223,8 +223,8 @@ input:focus, textarea:focus { outline: 2px solid var(--accent-dark); outline-off
   .project-detail-grid { grid-template-columns: 1fr; gap: 32px; }
   .project-detail-footer { align-items: flex-start; flex-direction: column; }
   .carousel { max-width: 100%; margin-bottom: 32px; }
-  .carousel img { max-height: 55vh; }
-  .carousel-arrows { right: 0; left: 0; padding: 0 8px; }
+  .carousel-image-button { height: min(55vh, 405px); }
+  .carousel-arrows { right: 0; left: 0; height: min(55vh, 405px); padding: 0 8px; }
   .skill { grid-template-columns: 1fr; row-gap: 4px; font-size: 1.05rem; }
   .skill small { text-align: left; font-size: .9rem; }
   .contact-form { padding: 24px; }

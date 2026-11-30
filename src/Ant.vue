@@ -69,7 +69,7 @@ function previous() {
 
       <p class="eyebrow project-meta">Stage · Avril — juin 2026</p>
       <h1>ANT</h1>
-      <p class="project-intro">Application d’automatisation de workflows</p>
+      <p class="project-intro">Automated N8N Taskhub - Application d’automatisation de workflows</p>
 
       <section class="project-context">
         <h2>Contexte</h2>
