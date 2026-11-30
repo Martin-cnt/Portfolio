@@ -16,7 +16,7 @@ const closeButton = ref(null)
 let previousBodyOverflow = ''
 const screenshots = [
   {
-    src: `${import.meta.env.BASE_URL}ANT/home%20ANT.webp`,
+    src: `${import.meta.env.BASE_URL}ANT/home_ant.webp`,
     alt: 'Accueil d’ANT avec la liste des workflows disponibles',
     caption: 'Accueil de l’application ANT et liste des workflows.',
   },
