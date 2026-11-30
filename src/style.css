@@ -218,6 +218,8 @@ input:focus, textarea:focus { outline: 2px solid var(--accent-dark); outline-off
 .carousel-count { margin: 12px 0 0; color: var(--muted); font-size: .9rem; font-weight: 700; text-align: center; }
 .carousel-button { display: grid; width: 44px; height: 44px; place-items: center; border: 0; border-radius: 50%; background: var(--accent); color: var(--white); font-size: 1.4rem; cursor: pointer; transition: background .2s; }
 .carousel-button:hover, .carousel-button:focus-visible { background: var(--accent-dark); }
+.carousel-button:disabled { cursor: wait; opacity: .7; }
+.carousel-error { margin: 8px 0 0; color: #b91c1c; text-align: center; }
 .image-lightbox { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden; overscroll-behavior: contain; padding: 64px 24px 24px; background: rgba(15, 23, 34, .94); }
 .image-lightbox-close { position: absolute; top: 18px; right: 24px; display: grid; width: 44px; height: 44px; place-items: center; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: transparent; color: var(--white); font-size: 1.8rem; cursor: pointer; }
 .image-lightbox-close:hover, .image-lightbox-close:focus-visible { background: var(--white); color: var(--dark); }

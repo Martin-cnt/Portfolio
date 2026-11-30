@@ -1,5 +1,6 @@
 <script setup>
 import { nextTick, onBeforeUnmount, ref } from 'vue'
+import { useCarouselImages } from './useCarouselImages'
 
 defineProps({
   homePageUrl: {
@@ -29,7 +30,14 @@ const images = [
   },
 ]
 
-const current = ref(0)
+const {
+  current,
+  isLoading: isImageLoading,
+  error: imageError,
+  markImageLoaded,
+  next,
+  previous,
+} = useCarouselImages(images)
 const isImageOpen = ref(false)
 const imageButton = ref(null)
 const closeButton = ref(null)
@@ -56,13 +64,6 @@ onBeforeUnmount(() => {
   }
 })
 
-function next() {
-  current.value = (current.value + 1) % images.length
-}
-
-function previous() {
-  current.value = (current.value - 1 + images.length) % images.length
-}
 </script>
 
 <template>
@@ -83,24 +84,26 @@ function previous() {
       </section>
 
       <section class="carousel" aria-roledescription="carrousel" aria-label="Captures d’écran du projet">
-        <div class="carousel-stage">
+        <div class="carousel-stage" :aria-busy="isImageLoading">
           <figure class="carousel-slide">
             <button
               ref="imageButton"
               class="carousel-image-button"
               type="button"
               aria-label="Afficher l’image en grand format"
+              :disabled="isImageLoading"
               @click="openImage"
             >
-              <img :src="images[current].src" :alt="images[current].alt" />
+              <img :src="images[current].src" :alt="images[current].alt" @load="markImageLoaded" />
             </button>
             <figcaption>{{ images[current].description }}</figcaption>
           </figure>
           <div v-if="images.length > 1" class="carousel-arrows">
-            <button class="carousel-button" type="button" aria-label="Image précédente" @click="previous">←</button>
-            <button class="carousel-button" type="button" aria-label="Image suivante" @click="next">→</button>
+            <button class="carousel-button" type="button" aria-label="Image précédente" :disabled="isImageLoading" @click="previous">←</button>
+            <button class="carousel-button" type="button" aria-label="Image suivante" :disabled="isImageLoading" @click="next">→</button>
           </div>
         </div>
+        <p v-if="imageError" class="carousel-error" role="status">{{ imageError }}</p>
         <p v-if="images.length > 1" class="carousel-count" aria-live="polite">{{ current + 1 }} / {{ images.length }}</p>
       </section>
 
