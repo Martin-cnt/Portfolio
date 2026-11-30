@@ -1,5 +1,5 @@
 <script setup>
-import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import Projet from './Projet.vue'
 import Quixo from './Quixo.vue'
 import AutoFest from './AutoFest.vue'
@@ -50,7 +50,7 @@ function openProject(project) {
   window.history.pushState({ portfolioProject: true }, '', url)
   projectHistoryEntry = true
   activeProject.value = project
-  window.scrollTo(0, 0)
+  nextTick(() => window.scrollTo({ top: 0, behavior: 'instant' }))
 }
 
 function syncProjectFromLocation(event) {
@@ -72,7 +72,7 @@ function returnToProjects() {
 function goToHome() {
   window.history.replaceState({}, '', homePageUrl)
   activeProject.value = null
-  window.scrollTo(0, 0)
+  nextTick(() => window.scrollTo({ top: 0, behavior: 'instant' }))
 }
 
 onMounted(() => window.addEventListener('popstate', syncProjectFromLocation))
@@ -120,7 +120,7 @@ async function sendMessage(event) {
   <header class="site-header">
     <nav class="nav container" aria-label="Navigation principale">
       <a v-if="activeProject" class="brand" :href="homePageUrl" @click.prevent="goToHome">Martin <span>CUINET</span></a>
-      <a v-else class="brand" href="#accueil" @click="closeMenu">Martin <span>CUINET</span></a>
+      <a v-else class="brand" href="#" @click="closeMenu">Martin <span>CUINET</span></a>
       <button
         class="menu-button"
         type="button"
