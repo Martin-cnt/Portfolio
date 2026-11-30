@@ -16,7 +16,7 @@ const closeButton = ref(null)
 let previousBodyOverflow = ''
 const screenshots = [
   {
-    src: `${import.meta.env.BASE_URL}AutoFest/map.png`,
+    src: `${import.meta.env.BASE_URL}AutoFest/map.webp`,
     alt: 'Carte interactive AutoFest avec les différentes zones de l’événement',
     caption: 'Carte interactive et informations sur les zones de l’événement.',
   },
