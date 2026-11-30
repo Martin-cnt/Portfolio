@@ -13,17 +13,17 @@ const githubProjectUrl = 'https://github.com/mdagbert/SAE_2.04'
 
 const images = [
   {
-    src: `${import.meta.env.BASE_URL}JNX/authentification.png`,
+    src: `${import.meta.env.BASE_URL}JNX/authentification.webp`,
     alt: 'Formulaire d’authentification de Jean Xtreme',
     description: 'Écran de connexion pour accéder au site.',
   },
   {
-    src: `${import.meta.env.BASE_URL}JNX/liste-envie.png`,
+    src: `${import.meta.env.BASE_URL}JNX/liste-envie.webp`,
     alt: 'Liste d’envies du site Jean Xtreme',
     description: 'Liste  et historique : les articles peuvent être ré-organisés, commandés et supprimés.',
   },
   {
-    src: `${import.meta.env.BASE_URL}JNX/graphic.png`,
+    src: `${import.meta.env.BASE_URL}JNX/graphic.webp`,
     alt: 'Graphiques de la partie administrateur de Jean Xtreme',
     description: 'Tableaux de bord et graphiques sur les données du site (partie administrateur).',
   },

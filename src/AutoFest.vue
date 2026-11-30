@@ -21,22 +21,22 @@ const screenshots = [
     caption: 'Carte interactive et informations sur les zones de l’événement.',
   },
   {
-    src: `${import.meta.env.BASE_URL}AutoFest/panier.png`,
+    src: `${import.meta.env.BASE_URL}AutoFest/panier.webp`,
     alt: 'Panier de réservations et formulaire de paiement AutoFest',
     caption: 'Panier regroupant les achats et les réservations.',
   },
   {
-    src: `${import.meta.env.BASE_URL}AutoFest/espace%20prestataire.png`,
+    src: `${import.meta.env.BASE_URL}AutoFest/espace%20prestataire.webp`,
     alt: 'Tableau de bord des ventes dans un espace prestataire.',
     caption: 'Espace prestataire et suivi des ventes.',
   },
   {
-    src: `${import.meta.env.BASE_URL}AutoFest/tab%20de%20bord%20admin.png`,
+    src: `${import.meta.env.BASE_URL}AutoFest/tab%20de%20bord%20admin.webp`,
     alt: 'Gestion des utilisateurs depuis le tableau de bord administrateur AutoFest',
     caption: 'Panel d’administration : gestion des utilisateurs et demande de prestation.',
   },
   {
-    src: `${import.meta.env.BASE_URL}AutoFest/creer%20une%20prestation.png`,
+    src: `${import.meta.env.BASE_URL}AutoFest/creer%20une%20prestation.webp`,
     alt: 'Formulaire de création d’une prestation AutoFest',
     caption: 'Formulaire de création d’une prestation par un prestataire.',
   },

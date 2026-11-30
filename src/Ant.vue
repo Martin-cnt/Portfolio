@@ -16,17 +16,17 @@ const closeButton = ref(null)
 let previousBodyOverflow = ''
 const screenshots = [
   {
-    src: `${import.meta.env.BASE_URL}ANT/home%20ANT.png`,
+    src: `${import.meta.env.BASE_URL}ANT/home%20ANT.webp`,
     alt: 'Accueil d’ANT avec la liste des workflows disponibles',
     caption: 'Accueil de l’application ANT et liste des workflows.',
   },
   {
-    src: `${import.meta.env.BASE_URL}ANT/sh%C3%A9ma%20workflow%20modif%20dimension%20d%20image.png`,
+    src: `${import.meta.env.BASE_URL}ANT/sh%C3%A9ma%20workflow%20modif%20dimension%20d%20image.webp`,
     alt: 'Schéma illustrant les images sources et le résultat redimensionné par l’intelligence artificielle',
     caption: 'Schéma du workflow de modification de dimension de l’image avec l’IA.',
   },
   {
-    src: `${import.meta.env.BASE_URL}ANT/workflow%20modif%20dimension%20image.png`,
+    src: `${import.meta.env.BASE_URL}ANT/workflow%20modif%20dimension%20image.webp`,
     alt: 'Workflow N8N de traitement d’image avec OpenAI Image',
     caption: 'Workflow N8N de modification de dimension de l’image et appel à l’API OpenAI.',
   },

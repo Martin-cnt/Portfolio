@@ -18,11 +18,11 @@ const formFeedback = ref('')
 const hasFormError = ref(false)
 const activeProject = ref(getActiveProjectFromLocation())
 const cvUrl = '/Portfolio/CUINET_Martin_CV.pdf'
-const photoUrl = `${import.meta.env.BASE_URL}Photo_CV.jpg`
-const projectImageUrl = `${import.meta.env.BASE_URL}JNX/jnx.jpg`
-const quixoImageUrl = `${import.meta.env.BASE_URL}Quixo/QuixoImage.jpg`
-const autoFestLogoUrl = `${import.meta.env.BASE_URL}AutoFest/logo.png`
-const antLogoUrl = `${import.meta.env.BASE_URL}ANT/logo_ant.png`
+const photoUrl = `${import.meta.env.BASE_URL}Photo_CV.webp`
+const projectImageUrl = `${import.meta.env.BASE_URL}JNX/jnx.webp`
+const quixoImageUrl = `${import.meta.env.BASE_URL}Quixo/QuixoImage.webp`
+const autoFestLogoUrl = `${import.meta.env.BASE_URL}AutoFest/logo.webp`
+const antLogoUrl = `${import.meta.env.BASE_URL}ANT/logo_ant.webp`
 const homePageUrl = window.location.pathname
 let projectHistoryEntry = Boolean(window.history.state && window.history.state.portfolioProject)
 

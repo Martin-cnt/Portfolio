@@ -12,22 +12,22 @@ const emit = defineEmits(['back'])
 const githubProjectUrl = 'https://github.com/Natan90/Quixo'
 const images = [
   {
-    src: `${import.meta.env.BASE_URL}Quixo/QuixoImage.jpg`,
+    src: `${import.meta.env.BASE_URL}Quixo/QuixoImage.webp`,
     alt: 'Cubes et plateau du jeu Quixo',
     description: 'Le jeu de plateau Quixo.',
   },
   {
-    src: `${import.meta.env.BASE_URL}Quixo/comm.png`,
+    src: `${import.meta.env.BASE_URL}Quixo/comm.webp`,
     alt: 'Plateau Quixo affiché sans la version graphique du jeu',
     description: 'Le plateau de jeu sans interface graphique avec les coordonnées et les pions X et O.',
   },
   {
-    src: `${import.meta.env.BASE_URL}Quixo/Board.png`,
+    src: `${import.meta.env.BASE_URL}Quixo/Board.webp`,
     alt: 'Interface graphique du jeu Quixo',
     description: 'L’interface graphique du jeu Quixo.',
   },
   {
-    src: `${import.meta.env.BASE_URL}Quixo/QuixoComm.png`,
+    src: `${import.meta.env.BASE_URL}Quixo/QuixoComm.webp`,
     alt: 'Score des IA affiché dans la version console du jeu Quixo',
     description: ' Aperçu d’une partie et des scores attribués pour chaque possible de l’IA.',
   },
